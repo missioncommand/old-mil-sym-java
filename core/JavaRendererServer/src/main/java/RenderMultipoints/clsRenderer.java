@@ -1453,9 +1453,10 @@ public final class clsRenderer {
             ArrayList<ShapeInfo> shapeInfos = new ArrayList();
             ArrayList<ShapeInfo> modifierShapeInfos = new ArrayList();
             double scale = getScale(tg, converter, clipArea);
-            if (intersectsClipArea(tg, converter, clipArea)) {
+            if (intersectsClipArea(tg, converter, clipArea)) 
                 render_GE(tg, shapeInfos, modifierShapeInfos, converter, clipArea);
-            }
+            else
+                tg.set_WasClipped(true);
             mss.setSymbolShapes(shapeInfos);
             mss.setModifierShapes(modifierShapeInfos);
             mss.set_WasClipped(tg.get_WasClipped());

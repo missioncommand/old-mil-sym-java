@@ -1517,6 +1517,7 @@ public class MilStdSymbol {
             case "G*M*BDI---****X"://Obstacle Bypass Impossible
             case "G*M*BCB---****X"://Bridge or Gap?
             case "G*M*BCA---****X"://Assault Crossing?
+            case "G*M*NM----****X"://MSDZ, draws at a low point count
             case "G*M*OS----****X"://Abatis?
             case "G*M*BCL---****X"://?Lane?
             case "G*M*BCF---****X"://Ferry
